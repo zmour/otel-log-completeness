@@ -9,8 +9,11 @@ Let a SOC or an auditor answer one question from the stored logs alone:
 
 Three record attributes reuse names from the draft Audit Logging OTEP
 ([community#2409](https://github.com/open-telemetry/community/pull/2409)).
-The draft is not accepted and names may change; only the public description of
-the draft was used, not its full text.
+The draft is not accepted and names may change. Compared on 2026-12-18 with its
+[data model](https://github.com/apeirora/opentelemetry-specification/blob/auditing/specification/audit/data-model.md):
+same names, numbering from 1, one UUID per stream. One difference: the draft puts
+`audit.sequence.end` on the last log record, this project puts it on the last checkpoint,
+because the last log record is only known once the process stops.
 
 | Attribute | On | Meaning |
 |---|---|---|
