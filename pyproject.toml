@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "otel-log-completeness"
+version = "0.1.0"
+description = "Prove that OpenTelemetry logs reached the backend: sequence numbers, checkpoints and a verifier."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["opentelemetry-sdk>=1.46"]
+
+[project.optional-dependencies]
+test = ["pytest", "opentelemetry-exporter-otlp-proto-http>=1.46"]
+
+[project.scripts]
+otel-log-verify = "otel_log_completeness.verify:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

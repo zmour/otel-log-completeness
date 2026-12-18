@@ -1,0 +1,143 @@
+[
+  {
+    "scenario": "clean",
+    "emitted": 2000,
+    "stored_rows": 2000,
+    "truly_lost": 0,
+    "row_count_says_lost": 0,
+    "verifier_missing": 0,
+    "gaps_only_missing": 0,
+    "duplicates": 0,
+    "verdicts": [
+      "COMPLETE"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "backend_stores_duplicates",
+    "emitted": 3000,
+    "stored_rows": 4024,
+    "truly_lost": 0,
+    "row_count_says_lost": -1024,
+    "verifier_missing": 0,
+    "gaps_only_missing": 0,
+    "duplicates": 1024,
+    "verdicts": [
+      "COMPLETE"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "burst_overflows_sdk_queue",
+    "emitted": 20000,
+    "stored_rows": 3072,
+    "truly_lost": 16928,
+    "row_count_says_lost": 16928,
+    "verifier_missing": 16928,
+    "gaps_only_missing": 16928,
+    "duplicates": 0,
+    "verdicts": [
+      "LOSS"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "short_outage",
+    "emitted": 2000,
+    "stored_rows": 2000,
+    "truly_lost": 0,
+    "row_count_says_lost": 0,
+    "verifier_missing": 0,
+    "gaps_only_missing": 0,
+    "duplicates": 0,
+    "verdicts": [
+      "COMPLETE"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "long_outage",
+    "emitted": 8000,
+    "stored_rows": 4795,
+    "truly_lost": 3205,
+    "row_count_says_lost": 3205,
+    "verifier_missing": 3205,
+    "gaps_only_missing": 3205,
+    "duplicates": 0,
+    "verdicts": [
+      "LOSS"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "backend_acknowledges_but_loses",
+    "emitted": 10000,
+    "stored_rows": 8976,
+    "truly_lost": 1024,
+    "row_count_says_lost": 1024,
+    "verifier_missing": 1024,
+    "gaps_only_missing": 1024,
+    "duplicates": 0,
+    "verdicts": [
+      "LOSS"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "loss_hidden_by_duplicates",
+    "emitted": 6000,
+    "stored_rows": 7904,
+    "truly_lost": 512,
+    "row_count_says_lost": -1904,
+    "verifier_missing": 512,
+    "gaps_only_missing": 512,
+    "duplicates": 2416,
+    "verdicts": [
+      "LOSS"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "end_of_stream_lost",
+    "emitted": 4000,
+    "stored_rows": 2560,
+    "truly_lost": 1440,
+    "row_count_says_lost": 1440,
+    "verifier_missing": 1440,
+    "gaps_only_missing": 0,
+    "duplicates": 0,
+    "verdicts": [
+      "LOSS"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "killed_process",
+    "emitted": 2574,
+    "stored_rows": 2544,
+    "truly_lost": 30,
+    "row_count_says_lost": 30,
+    "verifier_missing": 0,
+    "gaps_only_missing": 0,
+    "duplicates": 0,
+    "verdicts": [
+      "UNPROVEN"
+    ],
+    "pass": true
+  },
+  {
+    "scenario": "source_never_connected",
+    "emitted": 1000,
+    "stored_rows": 500,
+    "truly_lost": 500,
+    "row_count_says_lost": 500,
+    "verifier_missing": 0,
+    "gaps_only_missing": 0,
+    "duplicates": 0,
+    "verdicts": [
+      "COMPLETE",
+      "ABSENT"
+    ],
+    "pass": true
+  }
+]

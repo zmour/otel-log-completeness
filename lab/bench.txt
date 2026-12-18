@@ -1,0 +1,2 @@
+emit: 4.2 us without, 6.1 us with the component (+1.9 us), median of 7 x 50000
+one record in OTLP protobuf, uncompressed: 277 -> 374 bytes (+97)
